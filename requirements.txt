@@ -1,0 +1,21 @@
+# Team Zenith — BIS Standards RAG Engine
+# Team Leader: Sumit Panigrahi
+
+# ── Core RAG ──────────────────────────────────────────────────
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+numpy>=1.24.0
+pdfplumber>=0.11.0
+scikit-learn>=1.4.0       # TF-IDF fallback
+
+# ── LLM Providers (use at least one) ─────────────────────────
+anthropic>=0.25.0         # Recommended: Claude Haiku
+# openai>=1.30.0          # Alternative: GPT-3.5-turbo
+# requests>=2.31.0        # For Ollama (local)
+
+# ── Web UI ────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Utilities ─────────────────────────────────────────────────
+python-dotenv>=1.0.0
+tqdm>=4.66.0
